@@ -15,8 +15,8 @@ Sprint End
 
 ## Estimation
 
-3x cow (9pts)
-1x fly (1pts)
-1x cat (2pts)
+* 3x cow (9pts)
+* 1x fly (1pts)
+* 1x cat (2pts)
 =============
 **sum 12pts**
