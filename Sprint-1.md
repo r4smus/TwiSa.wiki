@@ -1,7 +1,7 @@
 ## Sprint Start 
 09.08.18
 
-Sprint End
+## Sprint End
 23.08.18
 
 ## Holidays
