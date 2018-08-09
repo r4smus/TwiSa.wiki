@@ -7,10 +7,10 @@ Sprint End
 ## Holidays
 15.08.18
 
-**Total working days**
+## Total working days
 13 days
 
-**Man power**
+## Man power
 1 person [me :)]
 
 ## Estimation
