@@ -19,4 +19,4 @@ Sprint End
 * 1x fly (1pts)
 * 1x cat (2pts)
 =============
-**sum 12pts**
+* **sum 12pts**
