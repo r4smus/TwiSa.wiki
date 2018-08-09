@@ -14,6 +14,7 @@ Sprint End
 1 person [me :)]
 
 ## Estimation
+
 3x cow (9pts)
 1x fly (1pts)
 1x cat (2pts)
