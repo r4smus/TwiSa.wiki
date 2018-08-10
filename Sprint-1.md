@@ -16,9 +16,9 @@
 ## Estimation
 
 * 3x cow (9pts)
-* 1x fly (1pts)
+* 2x fly (2pts)
 * 1x cat (2pts)
 
 =============
 
-* **sum 12pts**
+* **sum 13pts**
