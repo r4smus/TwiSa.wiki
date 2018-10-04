@@ -1,0 +1,1 @@
+* Modularer Aufbau der Ergebnisseite, sodass die Anzeige eines Tweet Objekts sich nach den ausgewählten Attributen von der ersten Wizard Seite richtet.
