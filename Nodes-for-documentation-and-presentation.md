@@ -6,6 +6,7 @@
 * Außerdem ist es mit der Web Applikation möglich den Standort der beim Versenden des Tweets genutzt wurde mit anzuzeigen auf einer Karte.
 * Für die Dartellung eines Twitter Items wurde eine Komponente erstellte, die Anzeige als Liste und für die Anzeige auf der Karte verwendet wurde. Dazu wird in der HTML View das aktuelle Tweet Object als Parameter übergeben.#
 * Auf der Conditions Seite wurden Slider eingetzt, damit der User Zahlenbereiche für numerische Werte komportabel auswählen kann.
+* Input Validierung auf der ersten Wizard Seite um zu gewährleisten, dass zumindest ein Attribut und eine Ergbnisanzeige Option ausgewählt wurde.
 
 
 # Aufbau der Docu
